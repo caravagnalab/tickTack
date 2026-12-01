@@ -1,5 +1,5 @@
 pandoc: 3.8.3
-pkgdown: 2.2.0
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   a1_introduction: a1_introduction.html
@@ -9,7 +9,7 @@ articles:
   a5_Understanding_multiple_segments_timing: a5_Understanding_multiple_segments_timing.html
   a6_Simulate_data: a6_Simulate_data.html
   tickTack: tickTack.html
-last_built: 2026-05-04T13:48Z
+last_built: 2026-12-01T21:07Z
 urls:
   reference: https://caravagnalab.github.io/tickTack/reference
   article: https://caravagnalab.github.io/tickTack/articles
