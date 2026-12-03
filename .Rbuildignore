@@ -7,3 +7,7 @@
 ^docs$
 ^pkgdown$
 ^tickTack_models$
+^\.ci-library$
+^\.ci-stan$
+^_ci-check$
+^_site$

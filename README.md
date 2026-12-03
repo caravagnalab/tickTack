@@ -1,9 +1,9 @@
+[![Package CI](https://github.com/caravagnalab/tickTack/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/tickTack/actions/workflows/package-ci.yaml)
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/caravagnalab/tickTack/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/tickTack/actions)
 
 <!-- badges: end -->
 

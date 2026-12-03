@@ -55,3 +55,7 @@ rsconnect/
 .quarto
 docs
 inst/doc
+.ci-library/
+.ci-stan/
+_ci-check/
+_site/
