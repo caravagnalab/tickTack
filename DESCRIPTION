@@ -2,8 +2,7 @@ Package: tickTack
 Title: Timing Inference for Copy number alterations: Tracking Alterations in Cancer Karyotypes
 Version: 0.0.0.9
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"),
-           comment = c(ORCID = "YOUR-ORCID-ID"))
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
 Description: tickTack estimates the timing of simple copy-number alterations
     during tumour evolution. It uses the mutational signal in affected segments
     to time individual events and provides a hierarchical analysis to group
@@ -44,7 +43,7 @@ Remotes:
    caravagn/mobster,
    caravagn/CNAqc
 Depends: 
-    R (>= 2.10)
+    R (>= 3.5.0)
 LazyData: true
 URL: https://caravagnalab.github.io/tickTack/
 Suggests: 

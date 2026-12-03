@@ -1,4 +1,54 @@
 url: https://caravagnalab.github.io/tickTack/
 template:
   bootstrap: 5
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/tickTack/issues)'
+      lab_status:
+        title: Development status
+        text: 'Lifecycle: not declared
 
+
+          [![pkgdown](https://github.com/caravagnalab/tickTack/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/tickTack/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/tickTack/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/tickTack/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/a1_introduction.html
+    news:
+      text: Changelog
+      href: news/index.html
+authors:
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb

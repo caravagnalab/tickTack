@@ -46,6 +46,9 @@ for a CNA segment to be retained. Default is \code{1e6}.}
 \eqn{K} to evaluate. If \code{NULL} (default), the range is automatically
 set to \code{1:floor(sqrt(S))}, where \code{S} is the number of
 accepted segments.}
+
+\item{local_executable}{Logical. If true, compile or reuse the Stan executable
+in a \code{tickTack_models} directory under the working directory.}
 }
 \value{
 The input CNAqc object \code{x}, augmented with a \code{results_timing}
@@ -117,6 +120,5 @@ x_timed$results_timing$draws_and_summary[[as.character(best)]]$summarized_result
 
 }
 \seealso{
-\code{\link[CNAqc]{smooth_segments}}, \code{\link{prepare_input_data}},
-\code{\link{get_model}}
+\code{\link[CNAqc]{smooth_segments}}, \code{\link{prepare_input_data}}
 }
