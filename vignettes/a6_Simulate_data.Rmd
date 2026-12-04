@@ -7,9 +7,10 @@ vignette: >
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r graphics-device, include=FALSE}
+```{r graphics-device, include=FALSE, dev='pdf'}
 if (identical(Sys.info()[["sysname"]], "Darwin") && capabilities("aqua")) {
-  knitr::opts_chunk$set(dev.args = list(type = "quartz"))
+  options(bitmapType = "quartz")
+  knitr::opts_chunk$set(dev = "png", dev.args = list(type = "quartz"))
 }
 ```
 
