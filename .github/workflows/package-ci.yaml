@@ -37,6 +37,7 @@ jobs:
           retention-days: 7
 
   native:
+    name: native (${{ matrix.os }})
     if: github.event_name == 'push'
     strategy:
       fail-fast: false
